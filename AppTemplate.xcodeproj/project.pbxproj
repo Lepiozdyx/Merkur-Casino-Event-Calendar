@@ -1,0 +1,745 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		CE5F035A2E90173A004E65F1 /* AppsFlyerLib-Static in Frameworks */ = {isa = PBXBuildFile; productRef = CE5F03592E90173A004E65F1 /* AppsFlyerLib-Static */; };
+		CE7115A62E6F181600BFCB5A /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = CE7115A52E6F181600BFCB5A /* LaunchScreen.storyboard */; };
+		FA1739E92FA92DE800581EB4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FA1739E42FA92DE800581EB4 /* Assets.xcassets */; };
+		FA1739EA2FA92DE800581EB4 /* Montserrat-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FA1739AA2FA92DE800581EB4 /* Montserrat-Medium.ttf */; };
+		FA1739EB2FA92DE800581EB4 /* Montserrat-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FA1739A92FA92DE800581EB4 /* Montserrat-Bold.ttf */; };
+		FA1739EC2FA92DE800581EB4 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = FA1739E72FA92DE800581EB4 /* PrivacyInfo.xcprivacy */; };
+		FA1739ED2FA92DE800581EB4 /* Montserrat-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FA1739AB2FA92DE800581EB4 /* Montserrat-SemiBold.ttf */; };
+		FA1739EE2FA92DE800581EB4 /* EventListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739D82FA92DE800581EB4 /* EventListView.swift */; };
+		FA1739EF2FA92DE800581EB4 /* MainTabBarViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739E22FA92DE800581EB4 /* MainTabBarViewModel.swift */; };
+		FA1739F02FA92DE800581EB4 /* PasswordInputField.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739B62FA92DE800581EB4 /* PasswordInputField.swift */; };
+		FA1739F12FA92DE800581EB4 /* PersonalLogoutDialogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739D22FA92DE800581EB4 /* PersonalLogoutDialogView.swift */; };
+		FA1739F22FA92DE800581EB4 /* BuilderChoiceChipView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739C22FA92DE800581EB4 /* BuilderChoiceChipView.swift */; };
+		FA1739F32FA92DE800581EB4 /* EventDayCellView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739CB2FA92DE800581EB4 /* EventDayCellView.swift */; };
+		FA1739F42FA92DE800581EB4 /* BuilderInputFieldView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739C32FA92DE800581EB4 /* BuilderInputFieldView.swift */; };
+		FA1739F52FA92DE800581EB4 /* CalendarEventModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739B02FA92DE800581EB4 /* CalendarEventModels.swift */; };
+		FA1739F62FA92DE800581EB4 /* ScreenBackgroundView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739B82FA92DE800581EB4 /* ScreenBackgroundView.swift */; };
+		FA1739F72FA92DE800581EB4 /* EventCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739D62FA92DE800581EB4 /* EventCardView.swift */; };
+		FA1739F82FA92DE800581EB4 /* BonusScratchCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739BF2FA92DE800581EB4 /* BonusScratchCardView.swift */; };
+		FA1739F92FA92DE800581EB4 /* EventInfoPopupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739CC2FA92DE800581EB4 /* EventInfoPopupView.swift */; };
+		FA1739FA2FA92DE800581EB4 /* BonusesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739DC2FA92DE800581EB4 /* BonusesViewModel.swift */; };
+		FA1739FB2FA92DE800581EB4 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739E02FA92DE800581EB4 /* HomeViewModel.swift */; };
+		FA1739FC2FA92DE800581EB4 /* PersonalStatsCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739D42FA92DE800581EB4 /* PersonalStatsCardView.swift */; };
+		FA1739FD2FA92DE800581EB4 /* BonusModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739AD2FA92DE800581EB4 /* BonusModels.swift */; };
+		FA1739FE2FA92DE800581EB4 /* WeeklyProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739C02FA92DE800581EB4 /* WeeklyProgressView.swift */; };
+		FA1739FF2FA92DE800581EB4 /* EventListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739DF2FA92DE800581EB4 /* EventListViewModel.swift */; };
+		FA173A002FA92DE800581EB4 /* EventListModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739B22FA92DE800581EB4 /* EventListModels.swift */; };
+		FA173A012FA92DE800581EB4 /* HomeNearestEventCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739D02FA92DE800581EB4 /* HomeNearestEventCardView.swift */; };
+		FA173A022FA92DE800581EB4 /* MainContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739BC2FA92DE800581EB4 /* MainContainerView.swift */; };
+		FA173A032FA92DE800581EB4 /* BuilderMediaPickerRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739C42FA92DE800581EB4 /* BuilderMediaPickerRowView.swift */; };
+		FA173A042FA92DE800581EB4 /* BonusStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739AE2FA92DE800581EB4 /* BonusStore.swift */; };
+		FA173A052FA92DE800581EB4 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739E52FA92DE800581EB4 /* ContentView.swift */; };
+		FA173A062FA92DE800581EB4 /* BottomMenuItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739AF2FA92DE800581EB4 /* BottomMenuItem.swift */; };
+		FA173A072FA92DE800581EB4 /* HomeRegistrationSuccessOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739D12FA92DE800581EB4 /* HomeRegistrationSuccessOverlayView.swift */; };
+		FA173A082FA92DE800581EB4 /* FullScreenPhotoPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739C72FA92DE800581EB4 /* FullScreenPhotoPickerView.swift */; };
+		FA173A092FA92DE800581EB4 /* LoginViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739E12FA92DE800581EB4 /* LoginViewModel.swift */; };
+		FA173A0A2FA92DE800581EB4 /* BonusesMenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739BE2FA92DE800581EB4 /* BonusesMenuView.swift */; };
+		FA173A0B2FA92DE800581EB4 /* HomeLevelCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739CE2FA92DE800581EB4 /* HomeLevelCardView.swift */; };
+		FA173A0C2FA92DE800581EB4 /* EventBuilderViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739DD2FA92DE800581EB4 /* EventBuilderViewModel.swift */; };
+		FA173A0D2FA92DE800581EB4 /* EventBuilderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739C62FA92DE800581EB4 /* EventBuilderView.swift */; };
+		FA173A0E2FA92DE800581EB4 /* SizeExtention.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739A72FA92DE800581EB4 /* SizeExtention.swift */; };
+		FA173A0F2FA92DE800581EB4 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739B52FA92DE800581EB4 /* LoginView.swift */; };
+		FA173A102FA92DE800581EB4 /* EventCalendarViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739DE2FA92DE800581EB4 /* EventCalendarViewModel.swift */; };
+		FA173A112FA92DE800581EB4 /* EventBuilderModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739B12FA92DE800581EB4 /* EventBuilderModels.swift */; };
+		FA173A122FA92DE800581EB4 /* BuilderSectionTitleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739C52FA92DE800581EB4 /* BuilderSectionTitleView.swift */; };
+		FA173A132FA92DE800581EB4 /* EventListFilterButtonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739D72FA92DE800581EB4 /* EventListFilterButtonView.swift */; };
+		FA173A142FA92DE800581EB4 /* HomeMenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739CF2FA92DE800581EB4 /* HomeMenuView.swift */; };
+		FA173A152FA92DE800581EB4 /* PersonalProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739D32FA92DE800581EB4 /* PersonalProfileView.swift */; };
+		FA173A162FA92DE800581EB4 /* EventCalendarCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739C92FA92DE800581EB4 /* EventCalendarCardView.swift */; };
+		FA173A172FA92DE800581EB4 /* EventStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739B32FA92DE800581EB4 /* EventStore.swift */; };
+		FA173A182FA92DE800581EB4 /* BottomBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739BB2FA92DE800581EB4 /* BottomBarView.swift */; };
+		FA173A192FA92DE800581EB4 /* BottomBarItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739BA2FA92DE800581EB4 /* BottomBarItemView.swift */; };
+		FA173A1A2FA92DE800581EB4 /* EventCalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1739CA2FA92DE800581EB4 /* EventCalendarView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		CE71156C2E6F168000BFCB5A /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		CE7115342E6F0AB000BFCB5A /* AppTemplate.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AppTemplate.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CE7115A42E6F181600BFCB5A /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		CEF3187B2E72A659004E27D7 /* UserNotifications.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UserNotifications.framework; path = System/Library/Frameworks/UserNotifications.framework; sourceTree = SDKROOT; };
+		FA1739A72FA92DE800581EB4 /* SizeExtention.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SizeExtention.swift; sourceTree = "<group>"; };
+		FA1739A92FA92DE800581EB4 /* Montserrat-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Montserrat-Bold.ttf"; sourceTree = "<group>"; };
+		FA1739AA2FA92DE800581EB4 /* Montserrat-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Montserrat-Medium.ttf"; sourceTree = "<group>"; };
+		FA1739AB2FA92DE800581EB4 /* Montserrat-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Montserrat-SemiBold.ttf"; sourceTree = "<group>"; };
+		FA1739AD2FA92DE800581EB4 /* BonusModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BonusModels.swift; sourceTree = "<group>"; };
+		FA1739AE2FA92DE800581EB4 /* BonusStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BonusStore.swift; sourceTree = "<group>"; };
+		FA1739AF2FA92DE800581EB4 /* BottomMenuItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BottomMenuItem.swift; sourceTree = "<group>"; };
+		FA1739B02FA92DE800581EB4 /* CalendarEventModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarEventModels.swift; sourceTree = "<group>"; };
+		FA1739B12FA92DE800581EB4 /* EventBuilderModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventBuilderModels.swift; sourceTree = "<group>"; };
+		FA1739B22FA92DE800581EB4 /* EventListModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventListModels.swift; sourceTree = "<group>"; };
+		FA1739B32FA92DE800581EB4 /* EventStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventStore.swift; sourceTree = "<group>"; };
+		FA1739B52FA92DE800581EB4 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		FA1739B62FA92DE800581EB4 /* PasswordInputField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasswordInputField.swift; sourceTree = "<group>"; };
+		FA1739B82FA92DE800581EB4 /* ScreenBackgroundView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenBackgroundView.swift; sourceTree = "<group>"; };
+		FA1739BA2FA92DE800581EB4 /* BottomBarItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BottomBarItemView.swift; sourceTree = "<group>"; };
+		FA1739BB2FA92DE800581EB4 /* BottomBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BottomBarView.swift; sourceTree = "<group>"; };
+		FA1739BC2FA92DE800581EB4 /* MainContainerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainContainerView.swift; sourceTree = "<group>"; };
+		FA1739BE2FA92DE800581EB4 /* BonusesMenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BonusesMenuView.swift; sourceTree = "<group>"; };
+		FA1739BF2FA92DE800581EB4 /* BonusScratchCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BonusScratchCardView.swift; sourceTree = "<group>"; };
+		FA1739C02FA92DE800581EB4 /* WeeklyProgressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeeklyProgressView.swift; sourceTree = "<group>"; };
+		FA1739C22FA92DE800581EB4 /* BuilderChoiceChipView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuilderChoiceChipView.swift; sourceTree = "<group>"; };
+		FA1739C32FA92DE800581EB4 /* BuilderInputFieldView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuilderInputFieldView.swift; sourceTree = "<group>"; };
+		FA1739C42FA92DE800581EB4 /* BuilderMediaPickerRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuilderMediaPickerRowView.swift; sourceTree = "<group>"; };
+		FA1739C52FA92DE800581EB4 /* BuilderSectionTitleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuilderSectionTitleView.swift; sourceTree = "<group>"; };
+		FA1739C62FA92DE800581EB4 /* EventBuilderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventBuilderView.swift; sourceTree = "<group>"; };
+		FA1739C72FA92DE800581EB4 /* FullScreenPhotoPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FullScreenPhotoPickerView.swift; sourceTree = "<group>"; };
+		FA1739C92FA92DE800581EB4 /* EventCalendarCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventCalendarCardView.swift; sourceTree = "<group>"; };
+		FA1739CA2FA92DE800581EB4 /* EventCalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventCalendarView.swift; sourceTree = "<group>"; };
+		FA1739CB2FA92DE800581EB4 /* EventDayCellView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventDayCellView.swift; sourceTree = "<group>"; };
+		FA1739CC2FA92DE800581EB4 /* EventInfoPopupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventInfoPopupView.swift; sourceTree = "<group>"; };
+		FA1739CE2FA92DE800581EB4 /* HomeLevelCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeLevelCardView.swift; sourceTree = "<group>"; };
+		FA1739CF2FA92DE800581EB4 /* HomeMenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeMenuView.swift; sourceTree = "<group>"; };
+		FA1739D02FA92DE800581EB4 /* HomeNearestEventCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeNearestEventCardView.swift; sourceTree = "<group>"; };
+		FA1739D12FA92DE800581EB4 /* HomeRegistrationSuccessOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeRegistrationSuccessOverlayView.swift; sourceTree = "<group>"; };
+		FA1739D22FA92DE800581EB4 /* PersonalLogoutDialogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonalLogoutDialogView.swift; sourceTree = "<group>"; };
+		FA1739D32FA92DE800581EB4 /* PersonalProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonalProfileView.swift; sourceTree = "<group>"; };
+		FA1739D42FA92DE800581EB4 /* PersonalStatsCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonalStatsCardView.swift; sourceTree = "<group>"; };
+		FA1739D62FA92DE800581EB4 /* EventCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventCardView.swift; sourceTree = "<group>"; };
+		FA1739D72FA92DE800581EB4 /* EventListFilterButtonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventListFilterButtonView.swift; sourceTree = "<group>"; };
+		FA1739D82FA92DE800581EB4 /* EventListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventListView.swift; sourceTree = "<group>"; };
+		FA1739DC2FA92DE800581EB4 /* BonusesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BonusesViewModel.swift; sourceTree = "<group>"; };
+		FA1739DD2FA92DE800581EB4 /* EventBuilderViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventBuilderViewModel.swift; sourceTree = "<group>"; };
+		FA1739DE2FA92DE800581EB4 /* EventCalendarViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventCalendarViewModel.swift; sourceTree = "<group>"; };
+		FA1739DF2FA92DE800581EB4 /* EventListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventListViewModel.swift; sourceTree = "<group>"; };
+		FA1739E02FA92DE800581EB4 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		FA1739E12FA92DE800581EB4 /* LoginViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewModel.swift; sourceTree = "<group>"; };
+		FA1739E22FA92DE800581EB4 /* MainTabBarViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabBarViewModel.swift; sourceTree = "<group>"; };
+		FA1739E42FA92DE800581EB4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FA1739E52FA92DE800581EB4 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		FA1739E62FA92DE800581EB4 /* Merkur_Casino.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Merkur_Casino.entitlements; sourceTree = "<group>"; };
+		FA1739E72FA92DE800581EB4 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		CE7115362E6F0AB000BFCB5A /* AppTemplate */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = AppTemplate;
+			sourceTree = "<group>";
+		};
+		CE9DBAB62E9014FA0065A837 /* AppsFlyer */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = AppsFlyer;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CE7115312E6F0AB000BFCB5A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CE5F035A2E90173A004E65F1 /* AppsFlyerLib-Static in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		CE71152B2E6F0AB000BFCB5A = {
+			isa = PBXGroup;
+			children = (
+				FA1739E82FA92DE800581EB4 /* Merkur Casino */,
+				CE9DBAB62E9014FA0065A837 /* AppsFlyer */,
+				CE7115A52E6F181600BFCB5A /* LaunchScreen.storyboard */,
+				CE7115362E6F0AB000BFCB5A /* AppTemplate */,
+				CE7115352E6F0AB000BFCB5A /* Products */,
+				CEF3187A2E72A659004E27D7 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		CE7115352E6F0AB000BFCB5A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CE7115342E6F0AB000BFCB5A /* AppTemplate.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CEF3187A2E72A659004E27D7 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				CEF3187B2E72A659004E27D7 /* UserNotifications.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		FA1739A82FA92DE800581EB4 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				FA1739A72FA92DE800581EB4 /* SizeExtention.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		FA1739AC2FA92DE800581EB4 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				FA1739A92FA92DE800581EB4 /* Montserrat-Bold.ttf */,
+				FA1739AA2FA92DE800581EB4 /* Montserrat-Medium.ttf */,
+				FA1739AB2FA92DE800581EB4 /* Montserrat-SemiBold.ttf */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		FA1739B42FA92DE800581EB4 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				FA1739AD2FA92DE800581EB4 /* BonusModels.swift */,
+				FA1739AE2FA92DE800581EB4 /* BonusStore.swift */,
+				FA1739AF2FA92DE800581EB4 /* BottomMenuItem.swift */,
+				FA1739B02FA92DE800581EB4 /* CalendarEventModels.swift */,
+				FA1739B12FA92DE800581EB4 /* EventBuilderModels.swift */,
+				FA1739B22FA92DE800581EB4 /* EventListModels.swift */,
+				FA1739B32FA92DE800581EB4 /* EventStore.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		FA1739B72FA92DE800581EB4 /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				FA1739B52FA92DE800581EB4 /* LoginView.swift */,
+				FA1739B62FA92DE800581EB4 /* PasswordInputField.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		FA1739B92FA92DE800581EB4 /* Common */ = {
+			isa = PBXGroup;
+			children = (
+				FA1739B82FA92DE800581EB4 /* ScreenBackgroundView.swift */,
+			);
+			path = Common;
+			sourceTree = "<group>";
+		};
+		FA1739BD2FA92DE800581EB4 /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				FA1739BA2FA92DE800581EB4 /* BottomBarItemView.swift */,
+				FA1739BB2FA92DE800581EB4 /* BottomBarView.swift */,
+				FA1739BC2FA92DE800581EB4 /* MainContainerView.swift */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		FA1739C12FA92DE800581EB4 /* Bonuses */ = {
+			isa = PBXGroup;
+			children = (
+				FA1739BE2FA92DE800581EB4 /* BonusesMenuView.swift */,
+				FA1739BF2FA92DE800581EB4 /* BonusScratchCardView.swift */,
+				FA1739C02FA92DE800581EB4 /* WeeklyProgressView.swift */,
+			);
+			path = Bonuses;
+			sourceTree = "<group>";
+		};
+		FA1739C82FA92DE800581EB4 /* Builder */ = {
+			isa = PBXGroup;
+			children = (
+				FA1739C22FA92DE800581EB4 /* BuilderChoiceChipView.swift */,
+				FA1739C32FA92DE800581EB4 /* BuilderInputFieldView.swift */,
+				FA1739C42FA92DE800581EB4 /* BuilderMediaPickerRowView.swift */,
+				FA1739C52FA92DE800581EB4 /* BuilderSectionTitleView.swift */,
+				FA1739C62FA92DE800581EB4 /* EventBuilderView.swift */,
+				FA1739C72FA92DE800581EB4 /* FullScreenPhotoPickerView.swift */,
+			);
+			path = Builder;
+			sourceTree = "<group>";
+		};
+		FA1739CD2FA92DE800581EB4 /* Event */ = {
+			isa = PBXGroup;
+			children = (
+				FA1739C92FA92DE800581EB4 /* EventCalendarCardView.swift */,
+				FA1739CA2FA92DE800581EB4 /* EventCalendarView.swift */,
+				FA1739CB2FA92DE800581EB4 /* EventDayCellView.swift */,
+				FA1739CC2FA92DE800581EB4 /* EventInfoPopupView.swift */,
+			);
+			path = Event;
+			sourceTree = "<group>";
+		};
+		FA1739D52FA92DE800581EB4 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				FA1739CE2FA92DE800581EB4 /* HomeLevelCardView.swift */,
+				FA1739CF2FA92DE800581EB4 /* HomeMenuView.swift */,
+				FA1739D02FA92DE800581EB4 /* HomeNearestEventCardView.swift */,
+				FA1739D12FA92DE800581EB4 /* HomeRegistrationSuccessOverlayView.swift */,
+				FA1739D22FA92DE800581EB4 /* PersonalLogoutDialogView.swift */,
+				FA1739D32FA92DE800581EB4 /* PersonalProfileView.swift */,
+				FA1739D42FA92DE800581EB4 /* PersonalStatsCardView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		FA1739D92FA92DE800581EB4 /* List */ = {
+			isa = PBXGroup;
+			children = (
+				FA1739D62FA92DE800581EB4 /* EventCardView.swift */,
+				FA1739D72FA92DE800581EB4 /* EventListFilterButtonView.swift */,
+				FA1739D82FA92DE800581EB4 /* EventListView.swift */,
+			);
+			path = List;
+			sourceTree = "<group>";
+		};
+		FA1739DA2FA92DE800581EB4 /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				FA1739C12FA92DE800581EB4 /* Bonuses */,
+				FA1739C82FA92DE800581EB4 /* Builder */,
+				FA1739CD2FA92DE800581EB4 /* Event */,
+				FA1739D52FA92DE800581EB4 /* Home */,
+				FA1739D92FA92DE800581EB4 /* List */,
+			);
+			path = Screens;
+			sourceTree = "<group>";
+		};
+		FA1739DB2FA92DE800581EB4 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				FA1739B72FA92DE800581EB4 /* Auth */,
+				FA1739B92FA92DE800581EB4 /* Common */,
+				FA1739BD2FA92DE800581EB4 /* Main */,
+				FA1739DA2FA92DE800581EB4 /* Screens */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		FA1739E32FA92DE800581EB4 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				FA1739DC2FA92DE800581EB4 /* BonusesViewModel.swift */,
+				FA1739DD2FA92DE800581EB4 /* EventBuilderViewModel.swift */,
+				FA1739DE2FA92DE800581EB4 /* EventCalendarViewModel.swift */,
+				FA1739DF2FA92DE800581EB4 /* EventListViewModel.swift */,
+				FA1739E02FA92DE800581EB4 /* HomeViewModel.swift */,
+				FA1739E12FA92DE800581EB4 /* LoginViewModel.swift */,
+				FA1739E22FA92DE800581EB4 /* MainTabBarViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		FA1739E82FA92DE800581EB4 /* Merkur Casino */ = {
+			isa = PBXGroup;
+			children = (
+				FA1739A82FA92DE800581EB4 /* Extensions */,
+				FA1739AC2FA92DE800581EB4 /* Fonts */,
+				FA1739B42FA92DE800581EB4 /* Model */,
+				FA1739DB2FA92DE800581EB4 /* View */,
+				FA1739E32FA92DE800581EB4 /* ViewModel */,
+				FA1739E42FA92DE800581EB4 /* Assets.xcassets */,
+				FA1739E52FA92DE800581EB4 /* ContentView.swift */,
+				FA1739E62FA92DE800581EB4 /* Merkur_Casino.entitlements */,
+				FA1739E72FA92DE800581EB4 /* PrivacyInfo.xcprivacy */,
+			);
+			path = "Merkur Casino";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CE7115332E6F0AB000BFCB5A /* AppTemplate */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CE71154B2E6F0AB400BFCB5A /* Build configuration list for PBXNativeTarget "AppTemplate" */;
+			buildPhases = (
+				CE7115302E6F0AB000BFCB5A /* Sources */,
+				CE7115312E6F0AB000BFCB5A /* Frameworks */,
+				CE7115322E6F0AB000BFCB5A /* Resources */,
+				CE71156C2E6F168000BFCB5A /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				CE7115362E6F0AB000BFCB5A /* AppTemplate */,
+				CE9DBAB62E9014FA0065A837 /* AppsFlyer */,
+			);
+			name = AppTemplate;
+			packageProductDependencies = (
+				CE5F03592E90173A004E65F1 /* AppsFlyerLib-Static */,
+			);
+			productName = AppTemplate;
+			productReference = CE7115342E6F0AB000BFCB5A /* AppTemplate.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CE71152C2E6F0AB000BFCB5A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					CE7115332E6F0AB000BFCB5A = {
+						CreatedOnToolsVersion = 16.4;
+					};
+				};
+			};
+			buildConfigurationList = CE71152F2E6F0AB000BFCB5A /* Build configuration list for PBXProject "AppTemplate" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CE71152B2E6F0AB000BFCB5A;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				CE5F03582E90173A004E65F1 /* XCRemoteSwiftPackageReference "AppsFlyerFramework-Static" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = CE7115352E6F0AB000BFCB5A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CE7115332E6F0AB000BFCB5A /* AppTemplate */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CE7115322E6F0AB000BFCB5A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FA1739E92FA92DE800581EB4 /* Assets.xcassets in Resources */,
+				FA1739EA2FA92DE800581EB4 /* Montserrat-Medium.ttf in Resources */,
+				FA1739EB2FA92DE800581EB4 /* Montserrat-Bold.ttf in Resources */,
+				FA1739EC2FA92DE800581EB4 /* PrivacyInfo.xcprivacy in Resources */,
+				FA1739ED2FA92DE800581EB4 /* Montserrat-SemiBold.ttf in Resources */,
+				CE7115A62E6F181600BFCB5A /* LaunchScreen.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CE7115302E6F0AB000BFCB5A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FA1739EE2FA92DE800581EB4 /* EventListView.swift in Sources */,
+				FA1739EF2FA92DE800581EB4 /* MainTabBarViewModel.swift in Sources */,
+				FA1739F02FA92DE800581EB4 /* PasswordInputField.swift in Sources */,
+				FA1739F12FA92DE800581EB4 /* PersonalLogoutDialogView.swift in Sources */,
+				FA1739F22FA92DE800581EB4 /* BuilderChoiceChipView.swift in Sources */,
+				FA1739F32FA92DE800581EB4 /* EventDayCellView.swift in Sources */,
+				FA1739F42FA92DE800581EB4 /* BuilderInputFieldView.swift in Sources */,
+				FA1739F52FA92DE800581EB4 /* CalendarEventModels.swift in Sources */,
+				FA1739F62FA92DE800581EB4 /* ScreenBackgroundView.swift in Sources */,
+				FA1739F72FA92DE800581EB4 /* EventCardView.swift in Sources */,
+				FA1739F82FA92DE800581EB4 /* BonusScratchCardView.swift in Sources */,
+				FA1739F92FA92DE800581EB4 /* EventInfoPopupView.swift in Sources */,
+				FA1739FA2FA92DE800581EB4 /* BonusesViewModel.swift in Sources */,
+				FA1739FB2FA92DE800581EB4 /* HomeViewModel.swift in Sources */,
+				FA1739FC2FA92DE800581EB4 /* PersonalStatsCardView.swift in Sources */,
+				FA1739FD2FA92DE800581EB4 /* BonusModels.swift in Sources */,
+				FA1739FE2FA92DE800581EB4 /* WeeklyProgressView.swift in Sources */,
+				FA1739FF2FA92DE800581EB4 /* EventListViewModel.swift in Sources */,
+				FA173A002FA92DE800581EB4 /* EventListModels.swift in Sources */,
+				FA173A012FA92DE800581EB4 /* HomeNearestEventCardView.swift in Sources */,
+				FA173A022FA92DE800581EB4 /* MainContainerView.swift in Sources */,
+				FA173A032FA92DE800581EB4 /* BuilderMediaPickerRowView.swift in Sources */,
+				FA173A042FA92DE800581EB4 /* BonusStore.swift in Sources */,
+				FA173A052FA92DE800581EB4 /* ContentView.swift in Sources */,
+				FA173A062FA92DE800581EB4 /* BottomMenuItem.swift in Sources */,
+				FA173A072FA92DE800581EB4 /* HomeRegistrationSuccessOverlayView.swift in Sources */,
+				FA173A082FA92DE800581EB4 /* FullScreenPhotoPickerView.swift in Sources */,
+				FA173A092FA92DE800581EB4 /* LoginViewModel.swift in Sources */,
+				FA173A0A2FA92DE800581EB4 /* BonusesMenuView.swift in Sources */,
+				FA173A0B2FA92DE800581EB4 /* HomeLevelCardView.swift in Sources */,
+				FA173A0C2FA92DE800581EB4 /* EventBuilderViewModel.swift in Sources */,
+				FA173A0D2FA92DE800581EB4 /* EventBuilderView.swift in Sources */,
+				FA173A0E2FA92DE800581EB4 /* SizeExtention.swift in Sources */,
+				FA173A0F2FA92DE800581EB4 /* LoginView.swift in Sources */,
+				FA173A102FA92DE800581EB4 /* EventCalendarViewModel.swift in Sources */,
+				FA173A112FA92DE800581EB4 /* EventBuilderModels.swift in Sources */,
+				FA173A122FA92DE800581EB4 /* BuilderSectionTitleView.swift in Sources */,
+				FA173A132FA92DE800581EB4 /* EventListFilterButtonView.swift in Sources */,
+				FA173A142FA92DE800581EB4 /* HomeMenuView.swift in Sources */,
+				FA173A152FA92DE800581EB4 /* PersonalProfileView.swift in Sources */,
+				FA173A162FA92DE800581EB4 /* EventCalendarCardView.swift in Sources */,
+				FA173A172FA92DE800581EB4 /* EventStore.swift in Sources */,
+				FA173A182FA92DE800581EB4 /* BottomBarView.swift in Sources */,
+				FA173A192FA92DE800581EB4 /* BottomBarItemView.swift in Sources */,
+				FA173A1A2FA92DE800581EB4 /* EventCalendarView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		CE7115A52E6F181600BFCB5A /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				CE7115A42E6F181600BFCB5A /* LaunchScreen.storyboard */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		CE7115492E6F0AB400BFCB5A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_ENTITLEMENTS = /Users/user/Documents/Sources/AppTemplate/Entitlements.entitlements;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		CE71154A2E6F0AB400BFCB5A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_ENTITLEMENTS = /Users/user/Documents/Sources/AppTemplate/Entitlements.entitlements;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		CE71154C2E6F0AB400BFCB5A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Entitlements.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = TZCUKDMG3L;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Merkur Casino - play bonus";
+				INFOPLIST_KEY_NSCameraUsageDescription = "The app uses the camera to let you set a profile photo and attach event photos.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "The app uses the photo library to let you set a profile photo and attach event photos.";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Your permission helps us measure which advertising campaigns led to app installs and evaluate marketing performance.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = LaunchScreen;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.merkurcasino.bons;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		CE71154D2E6F0AB400BFCB5A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Entitlements.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = TZCUKDMG3L;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Merkur Casino - play bonus";
+				INFOPLIST_KEY_NSCameraUsageDescription = "The app uses the camera to let you set a profile photo and attach event photos.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "The app uses the photo library to let you set a profile photo and attach event photos.";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Your permission helps us measure which advertising campaigns led to app installs and evaluate marketing performance.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = LaunchScreen;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.merkurcasino.bons;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CE71152F2E6F0AB000BFCB5A /* Build configuration list for PBXProject "AppTemplate" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CE7115492E6F0AB400BFCB5A /* Debug */,
+				CE71154A2E6F0AB400BFCB5A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CE71154B2E6F0AB400BFCB5A /* Build configuration list for PBXNativeTarget "AppTemplate" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CE71154C2E6F0AB400BFCB5A /* Debug */,
+				CE71154D2E6F0AB400BFCB5A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		CE5F03582E90173A004E65F1 /* XCRemoteSwiftPackageReference "AppsFlyerFramework-Static" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AppsFlyerSDK/AppsFlyerFramework-Static";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.17.6;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		CE5F03592E90173A004E65F1 /* AppsFlyerLib-Static */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CE5F03582E90173A004E65F1 /* XCRemoteSwiftPackageReference "AppsFlyerFramework-Static" */;
+			productName = "AppsFlyerLib-Static";
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = CE71152C2E6F0AB000BFCB5A /* Project object */;
+}
